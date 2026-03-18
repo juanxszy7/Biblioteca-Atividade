@@ -45,7 +45,7 @@ namespace BibliotecaDoJuan
                 EstoqueLivro -= 1;
                 Console.Clear();
                 Console.WriteLine("------------------------------------------------------");
-                Console.WriteLine("             Livro Emprestado Com Sucesso             ");
+                Console.WriteLine("                  Livro Emprestado             ");
                 Console.WriteLine("------------------------------------------------------");
                 return true;
 
